@@ -42,7 +42,7 @@
         <div class="container">
           <h1>Privacy Policy</h1>
           <p class="doc-meta">
-            Last updated 19 November 2026 &middot; applies to the BSFChat apps
+            Last updated 17 December 2026 &middot; applies to the BSFChat apps
             for macOS, Windows, Linux, iPhone and Android, and to the servers we
             run at <code>bsfchat.com</code>
           </p>
@@ -481,7 +481,18 @@
             </li>
             <li>Your two-factor secret, if you turned two-factor on.</li>
             <li>Which BSFChat servers you have signed in to, and when.</li>
-            <li>Active sessions: when created, when they expire. <strong>No IP address, no browser, no device information is recorded against a session.</strong></li>
+            <li>
+              Active sessions: when created, when they expire, and two things
+              that let you tell your sessions apart in the list at
+              <code>id.bsfchat.com</code>: <strong>a short name for the browser
+              you signed in with</strong> (such as &ldquo;Firefox on
+              Windows&rdquo;, worked out from its user-agent string, which is
+              not itself kept) and <strong>the network you signed in from, cut
+              down to a range</strong> (the first three parts of an IPv4
+              address, or the first half of an IPv6 address), never your full
+              IP address. Both are deleted with the session: when you sign out
+              of it, or a week after you signed in.
+            </li>
           </ul>
           <p>
             <strong>Email is coming, and this is the limit we are putting on it
@@ -934,6 +945,14 @@
             deleted from the app or at <code>id.bsfchat.com</code> (section 6);
             and files on our chat servers are now kept in object storage with
             our hosting provider (sections 4 and 9).
+          </p>
+          <p>
+            <strong>What changed on 17 December 2026:</strong> a correction.
+            Section 6 said that no IP address, browser or device information is
+            recorded against a BSFChat ID session. Since 19 November it has
+            been: a short browser name and the network range you signed in
+            from, so that you can tell your sessions apart. Section 6 now says
+            exactly what is kept and when it is deleted.
           </p>
           <p>
             One planned change is still to come, and it is written into this

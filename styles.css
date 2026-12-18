@@ -39,6 +39,8 @@
   --text-muted: #b5bac1;
   --accent: #5865f2;
   --accent-hover: #4752c4;
+  /* Link text on the dark backgrounds: --accent is 3.6:1 there, under AA. */
+  --link: #949cf7;
   --border: rgba(255, 255, 255, 0.06);
   --warn: #faa61a;
   --radius: 12px;
@@ -107,7 +109,9 @@ pre code { background: transparent; padding: 0; }
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
-  padding: 0.9rem 0;
+  /* Block only: the side padding is .container's, which a shorthand here
+     overrode, putting the logo against the screen edge on a phone. */
+  padding-block: 0.9rem;
 }
 
 .brand { display: inline-flex; align-items: center; gap: 0.6rem; font-weight: 700; }
@@ -261,8 +265,9 @@ html { scroll-behavior: smooth; }
 .doc strong { color: var(--text); font-weight: 600; }
 .doc ul, .doc ol { margin: 0 0 1rem; padding-left: 1.3rem; }
 .doc li { margin-bottom: 0.5rem; }
-.doc a { color: var(--accent); }
-.doc a:hover { text-decoration: underline; }
+/* Underlined: by colour alone a link is barely apart from the muted text. */
+.doc a { color: var(--link); text-decoration: underline; }
+.doc a:hover { text-decoration-thickness: 2px; }
 
 .doc-meta {
   font-size: 0.9rem;
